@@ -49,7 +49,7 @@ The platform has been in hosted beta since November 2026.
 
 ## Technologies
 
-**Frontend:** React, TypeScript, JavaScript, Next.js, Redux, HTML, CSS, SCSS, Vite
+**Frontend:** React, TypeScript, JavaScript, Next.js (hands-on independent project experience — portfolio built and deployed with Next.js; not enterprise experience), Redux, HTML, CSS, SCSS, Vite
 
 **Backend and integration:** Node.js, Express, Java, REST APIs, MongoDB
 
